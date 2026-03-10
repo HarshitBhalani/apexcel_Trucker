@@ -2,7 +2,7 @@
 
 import React, { useRef, useState } from "react";
 import Image from "next/image";
-import { Pencil } from "lucide-react";
+import { BadgeCheck, Pencil } from "lucide-react";
 
 export default function UserMetaCard() {
   const [image, setImage] = useState("/trucker-images/user/owner.jpg");
@@ -29,7 +29,6 @@ export default function UserMetaCard() {
       "
     >
       <div className="flex items-center gap-4">
-
         {/* Profile Image */}
         <div className="relative h-16 w-16">
           <div className="h-16 w-16 rounded-full overflow-hidden border border-orange-400/50">
@@ -62,14 +61,27 @@ export default function UserMetaCard() {
 
         {/* User Info */}
         <div>
-          <h3 className="text-sm font-black text-orange-600 dark:text-orange-400">
-            Harshit Bhalani
-          </h3>
+          <div className="flex flex-wrap items-center gap-2">
+            <h3 className="text-sm font-black text-orange-600 dark:text-orange-400">
+              Harshit Bhalani
+            </h3>
+            <div className="inline-flex items-center gap-2 rounded-2xl border border-green-100 bg-green-50 px-3 py-1.5 shadow-inner">
+              <BadgeCheck size={14} className="text-green-600" />
+              <span className="text-xs font-bold text-green-700">
+                Verified
+              </span>
+            </div>
+            <div className="inline-flex items-center gap-2 rounded-2xl border border-green-100 bg-green-50 px-3 py-1.5 shadow-inner">
+              <span className="h-2 w-2 rounded-full bg-green-500" />
+              <span className="text-xs font-bold text-green-700">
+                Active
+              </span>
+            </div>
+          </div>
           <p className="text-xs font-medium text-gray-600 dark:text-gray-400">
             APMLXXXX - Website Developer
           </p>
         </div>
-
       </div>
     </div>
   );

@@ -190,13 +190,13 @@ const AppSidebar: React.FC = () => {
       onMouseLeave={() => setIsHovered(false)}
     >
       {/* LOGO */}
-      <div className="h-20 shrink-0 border-b border-gray-100 bg-white px-6">
+      <div className="h-24 shrink-0 border-b border-gray-100 bg-white px-6">
         <Link href={TRUCKER_BASE} className="flex h-full items-center justify-center gap-3">
           <Image
             src="/trucker-images/logo/logo.png"
             alt="Logo"
-            width={isCollapsed ? 36 : 40}
-            height={isCollapsed ? 36 : 40}
+            width={isCollapsed ? 48 : 65}
+            height={isCollapsed ? 48 : 65}
             priority
           />
           {!isCollapsed && (
@@ -213,7 +213,7 @@ const AppSidebar: React.FC = () => {
       </div>
 
       {/* SCROLL */}
-      <div className="sidebar-scroll-hidden flex-1 overflow-y-auto bg-white px-4 py-6">
+      <div className="sidebar-scroll-hidden flex-1 overflow-y-auto overflow-x-hidden bg-white px-4 py-6">
         <nav className="space-y-6">
           {!isCollapsed && (
             <p className="px-3 text-[10px] font-black uppercase tracking-widest text-orange-500">

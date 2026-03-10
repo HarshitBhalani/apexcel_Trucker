@@ -30,7 +30,7 @@ export default function UserInfoCard() {
         {/* Company Name */}
         <div>
           <p className="mb-1 text-xs text-gray-500 dark:text-gray-400">
-            Company Name
+            Company Name & branch name
           </p>
           <p className="text-xs font-semibold text-gray-800 dark:text-gray-100">
             {profileData.companyName}

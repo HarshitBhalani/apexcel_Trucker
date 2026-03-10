@@ -2,7 +2,7 @@
 
 import React, { useEffect, useState } from "react";
 import Image from "next/image";
-import { Menu, CalendarClock, ChevronDown } from "lucide-react";
+import { CalendarClock, ChevronDown } from "lucide-react";
 import NotificationDropdown from "@/trucker/components/header/NotificationDropdown";
 import UserDropdown from "@/trucker/components/header/UserDropdown";
 import { useSidebar } from "@/trucker/context/SidebarContext";
@@ -81,7 +81,13 @@ const AppHeader: React.FC = () => {
           onClick={handleToggle}
           className="w-10 h-10 rounded-xl bg-[#F0F7F8] border border-teal-100 flex items-center justify-center text-[#1a5d68] hover:bg-orange-50 hover:border-orange-100 hover:text-orange-600 transition-all shadow-sm shrink-0"
         >
-          <Menu size={20} />
+          <Image
+            src="/trucker-images/logo/menu.png"
+            alt="Menu"
+            width={20}
+            height={20}
+            className="object-contain"
+          />
         </button>
 
         <div className="hidden sm:flex items-center gap-3 bg-[#F0F7F8]/50 px-4 py-2 rounded-xl border border-teal-50">
@@ -126,8 +132,9 @@ const AppHeader: React.FC = () => {
               <span className="text-xs font-black text-black leading-none">
                 {currentTrucker?.name || "Harshit"}
               </span>
-              <span className="text-[9px] font-bold text-black uppercase tracking-widest mt-0.5">
-                APMLXXXX
+              <span className="mt-0.5 text-[9px] font-bold uppercase tracking-widest">
+                <span className="text-[#FB6514]">APML</span>
+                <span className="text-green-600">XXXX</span>
               </span>
             </div>
 

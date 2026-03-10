@@ -6,17 +6,17 @@ export default function UserAddressCard() {
   return (
     <div
       className="
-        rounded-2xl border border-orange-200 p-4
+        rounded-2xl border border-[#1A5D68]/20 p-4
         bg-white
-        dark:bg-[#111827] dark:border-orange-500/40
+        dark:bg-[#111827] dark:border-[#1A5D68]/40
       "
     >
-      <h4 className="mb-4 text-sm font-black text-orange-600 dark:text-orange-400">
+      <h4 className="mb-4 text-sm font-black text-[#1A5D68] dark:text-[#4facb9]">
         Address Details
       </h4>
 
       <div className="grid grid-cols-1 gap-4 md:grid-cols-3">
-        {/* Building / Apartment Number */}
+        {/* 1. Building / Apartment Number */}
         <div>
           <p className="mb-1 text-xs text-gray-500 dark:text-gray-400">
             Building / Apartment Number
@@ -26,7 +26,7 @@ export default function UserAddressCard() {
           </p>
         </div>
 
-        {/* Area Name */}
+        {/* 2. Area Name */}
         <div>
           <p className="mb-1 text-xs text-gray-500 dark:text-gray-400">
             Area Name
@@ -36,7 +36,17 @@ export default function UserAddressCard() {
           </p>
         </div>
 
-        {/* Landmark */}
+        {/* 3. PIN Code (Updated Position) */}
+        <div>
+          <p className="mb-1 text-xs text-gray-500 dark:text-gray-400">
+            PIN Code
+          </p>
+          <p className="text-xs font-semibold text-gray-800 dark:text-gray-100">
+            333890
+          </p>
+        </div>
+
+        {/* 4. Landmark */}
         <div>
           <p className="mb-1 text-xs text-gray-500 dark:text-gray-400">
             Landmark
@@ -46,7 +56,7 @@ export default function UserAddressCard() {
           </p>
         </div>
 
-        {/* City */}
+        {/* 5. City */}
         <div>
           <p className="mb-1 text-xs text-gray-500 dark:text-gray-400">
             City
@@ -56,7 +66,7 @@ export default function UserAddressCard() {
           </p>
         </div>
 
-        {/* State */}
+        {/* 6. State */}
         <div>
           <p className="mb-1 text-xs text-gray-500 dark:text-gray-400">
             State
@@ -66,7 +76,7 @@ export default function UserAddressCard() {
           </p>
         </div>
 
-        {/* Country */}
+        {/* 7. Country */}
         <div>
           <p className="mb-1 text-xs text-gray-500 dark:text-gray-400">
             Country
@@ -75,18 +85,7 @@ export default function UserAddressCard() {
             India
           </p>
         </div>
-
-        {/* PIN Code */}
-        <div>
-          <p className="mb-1 text-xs text-gray-500 dark:text-gray-400">
-            PIN Code
-          </p>
-          <p className="text-xs font-semibold text-gray-800 dark:text-gray-100">
-            380015
-          </p>
-        </div>
       </div>
     </div>
   );
 }
-

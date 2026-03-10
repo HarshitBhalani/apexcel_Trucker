@@ -131,3 +131,14 @@ body {
 .leaflet-container {
   z-index: 0 !important;
 }
+
+/* Hide horizontal scrollbar but allow scroll */
+/* Hide Scrollbar Completely */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

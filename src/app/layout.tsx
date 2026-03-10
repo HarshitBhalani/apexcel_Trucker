@@ -21,7 +21,6 @@ export const metadata: Metadata = {
     "Apexcel Move is an online truck booking and freight platform connecting truckers, shippers, and businesses across India.",
 };
 
-// YEH ROOT LAYOUT HAI. ISME HTML AUR BODY HONE ZAROORI HAIN.
 export default function RootLayout({
   children,
 }: {
@@ -29,13 +28,17 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en">
-      <body className={`${geistSans.variable} ${geistMono.variable} antialiased`}>
+      <body
+        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
+      >
         <GoogleAnalytics />
         <TopLoader />
-        
-        {/* Children yahan render honge (chahe (public) ho ya admin) */}
-        {children}
-        
+
+        {/* MAIN APP */}
+        <div className="min-h-screen w-full">
+          {children}
+        </div>
+
         <GoToTopButton />
       </body>
     </html>
